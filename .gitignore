@@ -1,0 +1,8 @@
+__pycache__/
+*.db
+.env
+check_report.txt
+android/.buildozer/
+android/bin/
+android/core.py
+android/ai.py
